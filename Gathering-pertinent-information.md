@@ -1,0 +1,1 @@
+[working of stepper motor](https://youtu.be/KM-5PYfRlso)
