@@ -18,5 +18,7 @@
 
 
 # 2.Function Tree
+![Function tree 2](https://user-images.githubusercontent.com/130656722/235854535-307e1495-59e5-47e0-bdac-6722e16f621f.png)
+
 
 
