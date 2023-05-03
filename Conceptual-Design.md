@@ -1,5 +1,5 @@
 # 1. Establishing means-Morphological Chart
-|Serial No|Subfunctions|Means1|Means2|Means3|Means4|
+|Serial No|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |---------|------------|------|------|------|------|
 |1|Striking the coin| Mechanical arm| pnuematic hammer| trigger mechanism| vibrating plate|
 |2|User input acceptor|buttons|touchscreen| joystick|keyboard|
