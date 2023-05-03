@@ -13,4 +13,4 @@
 |10|Determine coin colour|Colour sensor|Image processing| Light sensors|Manual Input|
 
 
-## 2.Concept Generation
+# 2.Concept Generation
