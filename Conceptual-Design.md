@@ -11,3 +11,6 @@
 |8|Determine striking of the coin| laser aiming| eye estimation|digital aiming|manual aiming|
 |9|Adjust the stricker| Allen key|Striker plate| Skriter screws| Spring|
 |10|Determine coin colour|Colour sensor|Image processing| Light sensors|Manual Input|
+
+
+## 2.Concept Generation
