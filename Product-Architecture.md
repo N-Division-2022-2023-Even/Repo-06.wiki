@@ -27,7 +27,13 @@
 
 
 
-# 4.Sub System Identified
+# 4.Subsystem Identified
+|SL.NO|SUBSYSTEM|
+|-----|---------| 
+|1|Movement Unit|
+|2|Detection Unit|
+|3|Function Unit|
+|4|Signal Unit|
 
 
 
