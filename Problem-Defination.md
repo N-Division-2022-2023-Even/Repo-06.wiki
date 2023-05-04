@@ -21,11 +21,7 @@
 |2|Cost| It should be built with minimum budget.|
 |3|Material to be used|It should be user friendly|
 
-## 2. Problem Defination 1:
-
-Design a semi automatic carrom robot, which is able to compete in a match of a carrom . The robot is attached to one side of the board and is able to hit the striker at different angles. Robot should be of, size 75x75 cm. Budget to build the robot should be within Rs 5000, the duration to make the robot ready is within 3 months. size of the carrom board should be around 60x60 cm and should function continuously for around 1 hour at minimum.
-
-## 3.Identifying Client's Objectives:
+## 3.3 Identifying Client's Objectives:
 |Sl.No| Objectives|
 |-----|-----------|
 |1|It should function for long period|
@@ -34,8 +30,21 @@ Design a semi automatic carrom robot, which is able to compete in a match of a c
 |4|It should strike all coins accurately|
 |5|It should hold the carrom board properly|
 
-## Problem Defination 2:
+## Problem Defination 1.1:
 Design a semi-automatic carrom robot, it should be portable, user friendly. It should function for long period and strike all coins accurately and hold the carrom board properly.
+
+
+## 3.4 Identify Constraints:
+|Sl.No| Constraints|
+|-----|------------|
+|1|Size- 75cmx75cm|
+|2|Budget <5000|
+|3|Duration required to make the robot- 3 months|
+|4|Size of the carrom board- 60x60|
+|5|Functioning time- minimum 1 hour|
+
+### Problem Definition 1.2:
+Design a semi automatic carrom robot, which is able to compete in a match of a carrom . The robot is attached to one side of the board and is able to hit the striker at different angles. Robot should be of, size 75x75 cm. Budget to build the robot should be within Rs 5000, the duration to make the robot ready is within 3 months. size of the carrom board should be around 60x60 cm and should function continuously for around 1 hour at minimum.
 
 ## 4.Establish Functions:
 |Sl.No|Functions|
@@ -54,4 +63,5 @@ Design a semi-automatic carrom robot, it should be portable, user friendly. It s
 |12|Handle striker|
 |13| Function semiautomatically| 
 
-
+### Problem Definition 1.3:
+Design a semi automatic carrom robot, which is able to compete in a match of a carrom . The robot is attached to one side of the board and is able to hit the striker at different angles. Robot should be of, size 75x75 cm. Budget to build the robot should be within Rs 5000, the duration to make the robot ready is within 3 months. Size of the carrom board should be around 60x60 cm and should function continuously for around 1 hour at minimum. It should work with complete efficiency and accurate striking.
