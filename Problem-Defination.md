@@ -1,7 +1,7 @@
 # PROBLEM DEFINATION
 ## NEED STATEMENT:
 ### Semi automatic carrom playing bot
-### 1.Questions and answers
+### 3.1 Questions and answers
 |  Sl.No  |     Questions     |      Answers    |     Objectives/Constraints/Functions    |
 |---------|-------------------|-----------------|-----------------------------------------|
 |1|What should be the weight of the machine?|It should not exceed 5kgs.|Constraint|
@@ -14,9 +14,12 @@
 |8|How should the carrom bot function?|The carrom bot should be semiautomatic.|Objective|
 |9|What should be the time taken to strike the striker?|It should be between 5 to 10 seconds.|Constraint|
 
-### 2.Basic survey and requirements
+### 3.2 Basic survey and requirements
 |Sl.No| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
+|1|Maximum weight of the machine|It should be less than 5 kgs, it should be easy to carry|
+|2|Cost| It should be built with minimum budget.|
+|3|Material to be used|It should be user friendly|
 
 ## 2. Problem Defination 1:
 
