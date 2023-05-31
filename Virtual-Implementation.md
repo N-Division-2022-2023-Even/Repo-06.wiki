@@ -3,3 +3,5 @@
 |Sl. No.|Part Name|Person Responsible|Name of the material|Specification|Qty|Fabrication process if needed|
 |-------|---------|------------------|--------------------|-------------|---|------------------------------|
 
+| 1 | DC Motor | Sujal | Carbon Structure | 60rpm  40x40x50 mm | 2 |  | 
+
