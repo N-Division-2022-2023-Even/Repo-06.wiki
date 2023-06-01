@@ -6,6 +6,6 @@
 |3|DC Motor|1|200|To strike the coin|
 
 ## BATTERY SIZING FOR THE SYSTEM:
-|ACTUATOR USED|QUANTITY OF MOTOR USED|BATTERIES REQUIRED| DURATION UPTO WHICH BATTERY SUPPLIES ENERGY|
-|-------------|----------------------|------------------|--------------------------------------------|
+|ACTUATOR USED|QUANTITY OF MOTOR USED|BATTERIES REQUIRED|SPECIFICATIONS| DURATION UPTO WHICH BATTERY SUPPLIES ENERGY|
+|-------------|----------------------|------------------|--------------|--------------------------------------------|
 |DC Motor|4|1| 12V,5Ah| 4.166h|
