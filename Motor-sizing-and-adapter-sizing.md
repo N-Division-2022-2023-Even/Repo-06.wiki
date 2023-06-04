@@ -1,9 +1,13 @@
 # motor sizing
 ##  stricking unit
 length of sheet=7 centimeters
+
 width of sheet=5 centimeters
+
 thickness=0.1cm
+
 volume=3
+
 density of acrylic sheet=1.19g/cm^3=1.19*10^-3kg
 
 mass=density*volume
