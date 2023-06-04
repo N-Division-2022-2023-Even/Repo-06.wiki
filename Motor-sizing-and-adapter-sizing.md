@@ -1,5 +1,5 @@
-## motor sizing
-# stricking unit
+# motor sizing
+##  stricking unit
 length of sheet=7 centimeters
 width of sheet=5 centimeters
 thickness=0.1cm
